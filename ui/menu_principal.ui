@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* --- FONDO Y CONFIGURACIÓN GLOBAL DE LA VENTANA --- */
+QMainWindow {
+    background-color: #f1f5f9; /* Un gris azulado sumamente suave, estilo software moderno */
+    font-family: &quot;Segoe UI&quot;, &quot;Inter&quot;, Arial, sans-serif;
+}
+
+/* --- BARRA DE MENÚS SUPERIOR (QMenuBar) --- */
+QMenuBar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 5px;
+    font-size: 13px;
+    color: #1e293b;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 6px 12px;
+    border-radius: 4px;
+}
+
+QMenuBar::item:selected {
+    background-color: #e2e8f0; /* Color gris suave al pasar el mouse por el menú */
+    color: #0f172a;
+}
+
+QMenu {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    padding: 4px;
+}
+
+QMenu::item {
+    padding: 6px 25px 6px 20px;
+    border-radius: 4px;
+    color: #334155;
+}
+
+QMenu::item:selected {
+    background-color: #0d6efd; /* Azul cuando seleccionas un ejercicio del menú */
+    color: #ffffff;
+}
+
+/* --- MARCOS Y CONTENEDORES (QFrame / QWidget de fondo) --- */
+/* Ideal si metes los botones dentro de un QFrame para agruparlos por carpetas */
+QFrame#frameCarpeta1, QFrame#frameCarpeta2, QFrame#frameCarpeta3 {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* --- TÍTULOS DE LAS SECCIONES (QLABEL) --- */
+QLabel#lblTituloPrincipal {
+    font-size: 22px;
+    font-weight: bold;
+    color: #0f172a;
+    margin-bottom: 5px;
+}
+
+QLabel#lblSubtitulo {
+    font-size: 14px;
+    color: #64748b;
+}
+
+/* Etiquetas para identificar cada grupo/carpeta */
+QLabel.tituloCarpeta {
+    font-size: 14px;
+    font-weight: bold;
+    color: #475569;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- BOTONES DE LOS 25 EJERCICIOS (QPushButton) --- */
+/* Estilo limpio: fondo blanco, borde gris, texto azul. Cambia al pasar el mouse */
+QPushButton {
+    background-color: #ffffff;
+    color: #0d6efd;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-weight: 600;
+    font-size: 13px;
+    min-height: 25px;
+}
+
+/* Cuando el usuario pasa el mouse por encima del botón del ejercicio */
+QPushButton:hover {
+    background-color: #f0f7ff; /* Un azul extremadamente claro */
+    border: 1px solid #0d6efd;  /* El borde se vuelve azul brillante */
+}
+
+/* Cuando le dan clic */
+QPushButton:pressed {
+    background-color: #e0efff;
+}
+
+/* --- BOTÓN DE SALIR O ACCIONES ESPECIALES --- */
+QPushButton#btnSalir {
+    background-color: #ef4444; /* Rojo moderno */
+    color: #ffffff;
+    border: none;
+}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>40</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuClases">
+    <property name="title">
+     <string>Primer Parcial</string>
+    </property>
+    <addaction name="actionTriagulo"/>
+    <addaction name="actionCirculo"/>
+    <addaction name="actionRectangulo"/>
+    <addaction name="separator"/>
+    <addaction name="btn_salir"/>
+   </widget>
+   <addaction name="menuClases"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionTriagulo">
+   <property name="text">
+    <string>Área de un triángulo</string>
+   </property>
+  </action>
+  <action name="actionCirculo">
+   <property name="text">
+    <string>Área de un círculo</string>
+   </property>
+  </action>
+  <action name="actionRectangulo">
+   <property name="text">
+    <string>Área de un rectángulo</string>
+   </property>
+  </action>
+  <action name="btn_salir">
+   <property name="text">
+    <string>Salir</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
